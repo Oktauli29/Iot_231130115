@@ -1,1 +1,4 @@
-# Iot_231130115
+# smartplant
+Login:
+Email: siraitoktauli@gmail.com
+Pass: Oktauli123
